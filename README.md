@@ -573,6 +573,10 @@ tailscale serve --service=svc:my-name-of-service --https=3000 http://localhost:3
 - https://omarchy.org/
 - [Pop!_OS](https://system76.com/pop/)
 
+## SAAS and Services
+- Cloudflare Route emails: https://developers.cloudflare.com/email-service/get-started/route-emails/
+- Cloudflare Workers: https://developers.cloudflare.com/workers/
+  
 ---
 
 ## Fun and Off-topic
