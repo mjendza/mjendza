@@ -180,14 +180,15 @@ iOS:
 - https://auth0.com/
 - https://stytch.com/
 - https://www.descope.com/
-- https://clerk.com
+- https://clerk.com/
 - :lock: AWS Cognito Sample https://medium.com/@samudurand/protecting-lambda-urls-with-cognito-iam-lambda-edge-and-cdk-4ac79f9e779c
-
+  
 #### Self-Hosted
 
 - https://goauthentik.io/
 - https://www.keycloak.org/
-
+- https://github.com/pocket-id/pocket-id
+  
 #### Vendor Demos
 
 - [Microsoft Woodgrove Groceries -> Azure AD B2C MS Demo](https://woodgrovegroceries.net/)
@@ -199,7 +200,6 @@ iOS:
 - https://github.com/jhaals/yopass
 - https://github.com/JanssenProject/jans
 - https://github.com/jelhub/scimgateway
-- https://github.com/pocket-id/pocket-id
 
 ### Identity Testing & Debugging Tools
 
