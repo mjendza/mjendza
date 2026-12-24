@@ -199,6 +199,7 @@ iOS:
 - https://github.com/jhaals/yopass
 - https://github.com/JanssenProject/jans
 - https://github.com/jelhub/scimgateway
+- https://github.com/pocket-id/pocket-id
 
 ### Identity Testing & Debugging Tools
 
